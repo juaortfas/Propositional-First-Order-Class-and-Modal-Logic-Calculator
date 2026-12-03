@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Times New Roman",Times,serif;color:#111;background:#fff;line-height:1.55}
+.hero{position:relative;height:240px;background:#222 url("images/Screenshot.jpg") center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;padding:0 5%;color:#fff;text-align:left}
+.hero h1{margin:0;font-size:3rem;font-weight:700;text-shadow:0 2px 6px rgba(0,0,0,.8)}
+.hero p{margin:.4rem 0 0;font-size:1.25rem;text-shadow:0 2px 5px rgba(0,0,0,.8)}
+nav{display:flex;flex-wrap:wrap;background:#111;border-bottom:3px solid #888}
+nav a{color:#eee;text-decoration:none;padding:.8rem 1.1rem;font-size:1rem}
+nav a:hover,nav a.active{background:#fff;color:#111}
+main{max-width:1000px;margin:2rem auto;padding:0 1.2rem;min-height:45vh}
+h2{border-bottom:1px solid #111;padding-bottom:.3rem}
+footer{text-align:center;padding:1.2rem;border-top:1px solid #ccc;color:#444;font-size:.95rem}
+.cv-box{border:2px solid #111;padding:1rem;text-align:center}
+.cv-box iframe{width:100%;height:600px;border:1px solid #999}
+.btn,button{font-family:inherit;font-size:1rem;border:1px solid #111;background:#fff;color:#111;padding:.45rem .9rem;cursor:pointer}
+.btn:hover,button:hover{background:#111;color:#fff}
+.btn{display:inline-block;margin-top:.8rem;text-decoration:none}
+input[type=text]{font-family:"Courier New",monospace;font-size:1.3rem;width:100%;max-width:520px;padding:.4rem;border:2px solid #111}
+.pad{margin:.6rem 0}.pad button{min-width:2.6rem;font-size:1.2rem;margin:0 .25rem .35rem 0}
+.row{margin:.5rem 0}.row label{display:block;font-weight:700}.row input{max-width:620px}
+.count{font-size:.9rem;color:#555}
+.err{color:#a00;font-weight:700}
+#out{margin-top:1.4rem;overflow-x:auto}
+table.tt{border-collapse:collapse;margin:.5rem 0}
+.tt th,.tt td{border:1px solid #111;padding:.3rem .7rem;text-align:center;font-family:"Courier New",monospace}
+.tt th{background:#eee}.tt .fin{background:#111;color:#fff;font-weight:700}.tt td.fin{background:#e4e4e4;color:#111}
+.concl{border-left:5px solid #111;background:#f3f3f3;padding:.7rem 1rem;margin:1rem 0}
+.branches{display:flex;gap:1rem;flex-wrap:wrap}.branch{flex:1;min-width:260px;border:1px solid #999;padding:.4rem .8rem;margin:.3rem 0}
+.branch h4{margin:.2rem 0}.close{color:#a00;font-weight:700}.open{color:#060;font-weight:700}
+canvas,svg{max-width:100%;border:1px solid #ccc;background:#fff}
+details{margin:.8rem 0}summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){.hero h1{font-size:2rem}.hero p{font-size:1rem}.cv-box iframe{height:420px}}
