@@ -30,3 +30,6 @@ Categorized layer styled by descriptive attribute values (featured in the map le
 
 ### 3. Basemap
 * **`OpenStreetMap`:** Reference basemap providing metropolitan context for the campus location between Seville and Dos Hermanas.
+
+### 4. DOI Zenodo
+DOI 10.5281/zenodo.24804203
